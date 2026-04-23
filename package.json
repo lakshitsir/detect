@@ -1,0 +1,10 @@
+{
+  "name": "nsfw-detector-proxy",
+  "version": "1.0.0",
+  "description": "Proxy API for +18 detection with dev tag",
+  "main": "api/detect.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {}
+}
